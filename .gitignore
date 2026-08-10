@@ -5,3 +5,5 @@ __pycache__/
 *.pyc
 data/raw/
 data/processed/
+
+.ipynb_checkpoints/
