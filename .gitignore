@@ -1,9 +1,24 @@
+# Virtual environments
 .venv/
 venv/
+
+# Environment variables / secrets
 .env
+.env.*
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pipeline-generated data
 data/raw/
 data/processed/
 
-.ipynb_checkpoints/
+# Logs
+logs/
+
+# Local development files
+.vscode/
